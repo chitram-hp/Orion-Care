@@ -47,31 +47,31 @@ It's built the way a production system should be: authenticated users, a real Mo
 ## 🧭 How it works
 
 ```
-                     ┌─────────────────────────────┐
-                     │   React 19 + TypeScript UI   │
-                     │  (Vite · Tailwind · Framer)  │
-                     └──────────────┬──────────────┘
-                                    │ Axios / React Query
-                                    ▼
-                     ┌─────────────────────────────┐
-                     │      Express.js REST API      │
-                     │ JWT auth · Helmet · Rate-limit │
-                     └──────────────┬──────────────┘
-                                    │
-              ┌─────────────────────┼─────────────────────┐
-              ▼                                           ▼
-   ┌─────────────────────┐                   ┌─────────────────────────┐
-   │   MongoDB Atlas       │                   │   Orion Care AI Agent    │
-   │ Users · Doctors ·      │                   │      (LangChain.js)      │
-   │ Departments · Chats ·  │                   │                           │
-   │ Appointments · FAQs    │                   │  1. Embed the question   │
-   └─────────────────────┘                   │  2. similaritySearch() → │
-                                                │     Pinecone / local     │
-                                                │  3. Inject context into  │
-                                                │     a layered prompt     │
-                                                │  4. gpt-4o generates the │
-                                                │     grounded answer      │
-                                                └─────────────────────────┘
+  ┌────────────────────────────┐
+  │ React 19 + TypeScript UI   │
+  │ (Vite · Tailwind · Framer) │
+  └────────────────────────────┘
+                 │  Axios / React Query
+                 ▼
+┌────────────────────────────────┐
+│ Express.js REST API            │
+│ JWT auth · Helmet · Rate-limit │
+└────────────────────────────────┘
+                 │
+        ┌────────────┴─────────────┐
+        ▼                          ▼
+┌───────────────┐    ┌───────────────────────────┐
+│ MongoDB Atlas │    │ Orion Care AI Agent       │
+│               │    │ (LangChain.js)            │
+│ Users         │    │                           │
+│ Doctors       │    │ 1. Embed the question     │
+│ Departments   │    │ 2. similaritySearch() ->  │
+│ Chats         │    │    Pinecone / local store │
+│ Appointments  │    │ 3. Inject context into    │
+│ FAQs          │    │    a layered prompt       │
+└───────────────┘    │ 4. gpt-4o generates the   │
+                     │    grounded answer        │
+                     └───────────────────────────┘
 ```
 
 Full breakdown, including the exact request lifecycle for a chat message, lives in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
