@@ -1,0 +1,12 @@
+[
+  {
+    "id": "emergency-procedure",
+    "category": "Emergency Procedures",
+    "text": "In case of a medical emergency, call +1-800-555-0199 immediately or proceed to the Emergency Department at Ground Floor, Gate 2, open 24/7. For life-threatening situations, always call local emergency services (911 or your regional equivalent) first."
+  },
+  {
+    "id": "emergency-triage",
+    "category": "Emergency Procedures",
+    "text": "The Emergency Department uses a color-coded triage system: Red (immediate, life-threatening), Yellow (urgent), Green (non-urgent). Wait times vary based on triage category, not arrival order."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "doctor-1",
+    "category": "Doctors",
+    "text": "Dr. Sarah Chen, Cardiologist, Department of Cardiology. MD, DM Cardiology, 15 years experience. Available Mon-Fri, 9:00 AM - 2:00 PM, Room 304."
+  },
+  {
+    "id": "doctor-2",
+    "category": "Doctors",
+    "text": "Dr. Michael Okafor, Orthopedic Surgeon, Department of Orthopedics. MS Ortho, 12 years experience. Available Tue-Sat, 10:00 AM - 4:00 PM, Room 210."
+  },
+  {
+    "id": "doctor-3",
+    "category": "Doctors",
+    "text": "Dr. Anjali Rao, Pediatrician, Department of Pediatrics. MD Pediatrics, 9 years experience. Available Mon-Sat, 9:00 AM - 1:00 PM, Room 105."
+  },
+  {
+    "id": "doctor-4",
+    "category": "Doctors",
+    "text": "Dr. James Park, Neurologist, Department of Neurology. MD, DM Neurology, 18 years experience. Available Mon, Wed, Fri, 11:00 AM - 3:00 PM, Room 402."
+  }
+]

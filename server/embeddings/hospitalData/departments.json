@@ -1,0 +1,22 @@
+[
+  {
+    "id": "dept-cardiology",
+    "category": "Departments",
+    "text": "Cardiology Department: 3rd Floor. Handles heart-related conditions, ECG, echocardiography, and cardiac surgery consultations. Extension 310."
+  },
+  {
+    "id": "dept-orthopedics",
+    "category": "Departments",
+    "text": "Orthopedics Department: 2nd Floor. Handles bone, joint, and muscle conditions, fracture care, and joint replacement consultations. Extension 210."
+  },
+  {
+    "id": "dept-pediatrics",
+    "category": "Departments",
+    "text": "Pediatrics Department: 1st Floor. Handles child healthcare from infancy through adolescence, vaccinations, and growth monitoring. Extension 110."
+  },
+  {
+    "id": "dept-neurology",
+    "category": "Departments",
+    "text": "Neurology Department: 4th Floor. Handles brain, spine, and nervous system conditions including stroke care. Extension 410."
+  }
+]

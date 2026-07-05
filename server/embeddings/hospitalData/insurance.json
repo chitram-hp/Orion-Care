@@ -1,0 +1,12 @@
+[
+  {
+    "id": "insurance-accepted",
+    "category": "Insurance Information",
+    "text": "Accepted insurance providers: BlueCross BlueShield, Aetna, UnitedHealthcare, Cigna, Medicare, Medicaid, and select international travel insurance policies. Cashless treatment is available for empanelled insurers; others may require reimbursement claims."
+  },
+  {
+    "id": "insurance-preauth",
+    "category": "Insurance Information",
+    "text": "For planned surgeries and procedures, pre-authorization from the insurance provider is recommended at least 48 hours in advance. The billing desk (extension 150) assists with pre-authorization paperwork."
+  }
+]

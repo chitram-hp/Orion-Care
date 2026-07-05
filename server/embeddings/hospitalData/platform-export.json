@@ -1,0 +1,2732 @@
+[
+  {
+    "id": "hospital-main",
+    "category": "hospital",
+    "text": "City Care Hospital. Compassionate Care, Advanced Medicine. Address: 123 Healthcare Avenue, MG Road, Bangalore. Phone: +91-80-5555-0100. Emergency: +91-80-5555-0199. OPD: Mon-Sat 8:00 AM - 8:00 PM, Sun 9:00 AM - 1:00 PM. Parking: 500+ slots, 2 hours free for patients, valet available. ICU: 3rd Floor Block A, 50 beds, 24/7 intensivist coverage. Pharmacy 24/7. Facilities: ICU, NICU, Trauma Center, Blood Bank, Pharmacy, Laboratory, Radiology, Cafeteria, ATM, WiFi, Parking."
+  },
+  {
+    "id": "hospital-facilities",
+    "category": "facilities",
+    "text": "Facilities: ICU, NICU, Trauma Center, Blood Bank, Pharmacy, Laboratory, Radiology, Cafeteria, ATM, WiFi, Parking. Accessibility: Wheelchair ramps, Elevators, Braille signage, Hearing assistance. Cafeteria: Ground Floor, 7 AM - 9 PM, vegetarian and diabetic-friendly options. WiFi: Free WiFi in all patient areas. ATM: HDFC and SBI ATMs at main lobby."
+  },
+  {
+    "id": "doctor-0",
+    "category": "doctors",
+    "text": "Dr. Dr. Priya Shetty, Orthopedics, Orthopedics. Experience: 8 years. Languages: English, Bengali. Fee: ₹503. Available: Saturday-Tuesday, 9:00 AM - 7:00 PM. Room 496."
+  },
+  {
+    "id": "doctor-1",
+    "category": "doctors",
+    "text": "Dr. Dr. Kavya Menon, Pediatrics, Pediatrics. Experience: 19 years. Languages: Malayalam, Gujarati, Kannada. Fee: ₹903. Available: Wednesday-Friday, 11:00 AM - 7:00 PM. Room 212."
+  },
+  {
+    "id": "doctor-2",
+    "category": "doctors",
+    "text": "Dr. Dr. Shruti Desai, Endocrinology, Endocrinology. Experience: 27 years. Languages: Hindi, Gujarati, Marathi. Fee: ₹1927. Available: Wednesday-Monday, 9:00 AM - 4:00 PM. Room 322."
+  },
+  {
+    "id": "doctor-3",
+    "category": "doctors",
+    "text": "Dr. Dr. Arjun Sharma, Oncology, Oncology. Experience: 27 years. Languages: Telugu, Malayalam, Tamil. Fee: ₹1042. Available: Thursday-Tuesday, 11:00 AM - 6:00 PM. Room 347."
+  },
+  {
+    "id": "doctor-4",
+    "category": "doctors",
+    "text": "Dr. Dr. Aditya Gupta, Radiology, Radiology. Experience: 28 years. Languages: Malayalam, English. Fee: ₹2459. Available: Wednesday-Friday, 11:00 AM - 4:00 PM. Room 368."
+  },
+  {
+    "id": "doctor-5",
+    "category": "doctors",
+    "text": "Dr. Dr. Pooja Chopra, ENT, ENT. Experience: 18 years. Languages: Telugu, Hindi, Bengali, Malayalam. Fee: ₹859. Available: Saturday-Friday, 11:00 AM - 4:00 PM. Room 323."
+  },
+  {
+    "id": "doctor-6",
+    "category": "doctors",
+    "text": "Dr. Dr. Meera Patel, Anesthesiology, Anesthesiology. Experience: 18 years. Languages: Hindi, Malayalam, Kannada, Tamil. Fee: ₹831. Available: Wednesday-Saturday, 9:00 AM - 6:00 PM. Room 409."
+  },
+  {
+    "id": "doctor-7",
+    "category": "doctors",
+    "text": "Dr. Dr. Priya Joshi, Pathology, Pathology. Experience: 7 years. Languages: Telugu, Hindi, English, Malayalam. Fee: ₹1847. Available: Saturday-Thursday, 10:00 AM - 6:00 PM. Room 359."
+  },
+  {
+    "id": "doctor-8",
+    "category": "doctors",
+    "text": "Dr. Dr. Shruti Das, ENT, ENT. Experience: 13 years. Languages: Hindi, Bengali. Fee: ₹478. Available: Thursday-Tuesday, 10:00 AM - 7:00 PM. Room 586."
+  },
+  {
+    "id": "doctor-9",
+    "category": "doctors",
+    "text": "Dr. Dr. Rohan Malhotra, Pathology, Pathology. Experience: 16 years. Languages: English, Tamil, Gujarati, Kannada. Fee: ₹480. Available: Friday-Monday, 9:00 AM - 7:00 PM. Room 353."
+  },
+  {
+    "id": "doctor-10",
+    "category": "doctors",
+    "text": "Dr. Dr. Vikram Pillai, ENT, ENT. Experience: 12 years. Languages: Hindi, English, Tamil. Fee: ₹1498. Available: Thursday-Friday, 11:00 AM - 6:00 PM. Room 292."
+  },
+  {
+    "id": "doctor-11",
+    "category": "doctors",
+    "text": "Dr. Dr. Shruti Shetty, Rheumatology, Rheumatology. Experience: 18 years. Languages: Bengali, Malayalam, Gujarati. Fee: ₹1398. Available: Saturday-Thursday, 10:00 AM - 6:00 PM. Room 341."
+  },
+  {
+    "id": "doctor-12",
+    "category": "doctors",
+    "text": "Dr. Dr. Shruti Malhotra, Ophthalmology, Ophthalmology. Experience: 30 years. Languages: Hindi, Kannada, Tamil. Fee: ₹2417. Available: Wednesday-Wednesday, 9:00 AM - 4:00 PM. Room 505."
+  },
+  {
+    "id": "doctor-13",
+    "category": "doctors",
+    "text": "Dr. Dr. Rahul Banerjee, Pediatrics, Pediatrics. Experience: 22 years. Languages: Malayalam, Tamil, English. Fee: ₹1690. Available: Tuesday-Friday, 9:00 AM - 6:00 PM. Room 327."
+  },
+  {
+    "id": "doctor-14",
+    "category": "doctors",
+    "text": "Dr. Dr. Nisha Patel, Cardiology, Cardiology. Experience: 13 years. Languages: Kannada, Bengali, Gujarati. Fee: ₹687. Available: Tuesday-Saturday, 11:00 AM - 7:00 PM. Room 279."
+  },
+  {
+    "id": "doctor-15",
+    "category": "doctors",
+    "text": "Dr. Dr. Vikram Nair, Ophthalmology, Ophthalmology. Experience: 6 years. Languages: Kannada, English. Fee: ₹1371. Available: Tuesday-Monday, 9:00 AM - 5:00 PM. Room 306."
+  },
+  {
+    "id": "doctor-16",
+    "category": "doctors",
+    "text": "Dr. Dr. Aditya Mehta, Gynecology, Gynecology. Experience: 30 years. Languages: Malayalam, Marathi. Fee: ₹566. Available: Monday-Saturday, 11:00 AM - 4:00 PM. Room 301."
+  },
+  {
+    "id": "doctor-17",
+    "category": "doctors",
+    "text": "Dr. Dr. Rohan Sharma, Rheumatology, Rheumatology. Experience: 8 years. Languages: Kannada, Telugu. Fee: ₹1075. Available: Saturday-Tuesday, 9:00 AM - 4:00 PM. Room 313."
+  },
+  {
+    "id": "doctor-18",
+    "category": "doctors",
+    "text": "Dr. Dr. Rohan Rao, Pulmonology, Pulmonology. Experience: 29 years. Languages: Hindi, Bengali, Kannada. Fee: ₹1648. Available: Tuesday-Thursday, 11:00 AM - 6:00 PM. Room 105."
+  },
+  {
+    "id": "doctor-19",
+    "category": "doctors",
+    "text": "Dr. Dr. Aditya Nair, Gastroenterology, Gastroenterology. Experience: 25 years. Languages: Gujarati, Tamil. Fee: ₹908. Available: Wednesday-Saturday, 11:00 AM - 7:00 PM. Room 446."
+  },
+  {
+    "id": "doctor-20",
+    "category": "doctors",
+    "text": "Dr. Dr. Shruti Malhotra, Urology, Urology. Experience: 8 years. Languages: Marathi, Kannada, Hindi, Malayalam. Fee: ₹2153. Available: Friday-Saturday, 10:00 AM - 4:00 PM. Room 128."
+  },
+  {
+    "id": "doctor-21",
+    "category": "doctors",
+    "text": "Dr. Dr. Aditya Pillai, Ophthalmology, Ophthalmology. Experience: 8 years. Languages: Malayalam, Bengali, Hindi, Tamil. Fee: ₹1925. Available: Monday-Thursday, 10:00 AM - 5:00 PM. Room 171."
+  },
+  {
+    "id": "doctor-22",
+    "category": "doctors",
+    "text": "Dr. Dr. Karthik Patel, Dermatology, Dermatology. Experience: 10 years. Languages: Kannada, Hindi, Tamil. Fee: ₹517. Available: Monday-Saturday, 9:00 AM - 5:00 PM. Room 428."
+  },
+  {
+    "id": "doctor-23",
+    "category": "doctors",
+    "text": "Dr. Dr. Vikram Malhotra, Anesthesiology, Anesthesiology. Experience: 8 years. Languages: English, Tamil. Fee: ₹1631. Available: Thursday-Saturday, 11:00 AM - 5:00 PM. Room 126."
+  },
+  {
+    "id": "doctor-24",
+    "category": "doctors",
+    "text": "Dr. Dr. Ananya Gupta, Pediatrics, Pediatrics. Experience: 28 years. Languages: Malayalam, Telugu, Gujarati. Fee: ₹1182. Available: Monday-Tuesday, 10:00 AM - 4:00 PM. Room 312."
+  },
+  {
+    "id": "doctor-25",
+    "category": "doctors",
+    "text": "Dr. Dr. Pooja Menon, Pathology, Pathology. Experience: 9 years. Languages: Bengali, Tamil. Fee: ₹770. Available: Friday-Monday, 11:00 AM - 6:00 PM. Room 123."
+  },
+  {
+    "id": "doctor-26",
+    "category": "doctors",
+    "text": "Dr. Dr. Divya Singh, Radiology, Radiology. Experience: 6 years. Languages: Tamil, Telugu, Malayalam. Fee: ₹516. Available: Tuesday-Monday, 11:00 AM - 5:00 PM. Room 119."
+  },
+  {
+    "id": "doctor-27",
+    "category": "doctors",
+    "text": "Dr. Dr. Divya Sharma, Dermatology, Dermatology. Experience: 7 years. Languages: English, Gujarati, Hindi, Tamil. Fee: ₹379. Available: Thursday-Friday, 11:00 AM - 5:00 PM. Room 257."
+  },
+  {
+    "id": "doctor-28",
+    "category": "doctors",
+    "text": "Dr. Dr. Lakshmi Mehta, General Surgery, General Surgery. Experience: 27 years. Languages: English, Kannada, Gujarati, Hindi. Fee: ₹784. Available: Monday-Friday, 9:00 AM - 6:00 PM. Room 271."
+  },
+  {
+    "id": "doctor-29",
+    "category": "doctors",
+    "text": "Dr. Dr. Nisha Malhotra, Pathology, Pathology. Experience: 5 years. Languages: Tamil, Kannada. Fee: ₹738. Available: Thursday-Tuesday, 9:00 AM - 4:00 PM. Room 465."
+  },
+  {
+    "id": "doctor-30",
+    "category": "doctors",
+    "text": "Dr. Dr. Meera Gupta, Ophthalmology, Ophthalmology. Experience: 30 years. Languages: Marathi, Telugu. Fee: ₹1491. Available: Tuesday-Friday, 9:00 AM - 7:00 PM. Room 581."
+  },
+  {
+    "id": "doctor-31",
+    "category": "doctors",
+    "text": "Dr. Dr. Arjun Banerjee, Endocrinology, Endocrinology. Experience: 15 years. Languages: Telugu, Gujarati, English. Fee: ₹777. Available: Saturday-Wednesday, 11:00 AM - 7:00 PM. Room 151."
+  },
+  {
+    "id": "doctor-32",
+    "category": "doctors",
+    "text": "Dr. Dr. Sanjay Chopra, Urology, Urology. Experience: 30 years. Languages: Kannada, Gujarati. Fee: ₹1597. Available: Friday-Tuesday, 9:00 AM - 7:00 PM. Room 162."
+  },
+  {
+    "id": "doctor-33",
+    "category": "doctors",
+    "text": "Dr. Dr. Meera Shetty, ENT, ENT. Experience: 14 years. Languages: Bengali, Gujarati. Fee: ₹2329. Available: Tuesday-Thursday, 11:00 AM - 7:00 PM. Room 252."
+  },
+  {
+    "id": "doctor-34",
+    "category": "doctors",
+    "text": "Dr. Dr. Meera Menon, Anesthesiology, Anesthesiology. Experience: 16 years. Languages: Gujarati, English. Fee: ₹1820. Available: Tuesday-Saturday, 11:00 AM - 7:00 PM. Room 242."
+  },
+  {
+    "id": "doctor-35",
+    "category": "doctors",
+    "text": "Dr. Dr. Meera Kumar, Gastroenterology, Gastroenterology. Experience: 6 years. Languages: Kannada, Tamil, Gujarati, Marathi. Fee: ₹1050. Available: Thursday-Monday, 10:00 AM - 5:00 PM. Room 324."
+  },
+  {
+    "id": "doctor-36",
+    "category": "doctors",
+    "text": "Dr. Dr. Divya Mehta, Nephrology, Nephrology. Experience: 30 years. Languages: Gujarati, Hindi. Fee: ₹2398. Available: Monday-Friday, 10:00 AM - 4:00 PM. Room 545."
+  },
+  {
+    "id": "doctor-37",
+    "category": "doctors",
+    "text": "Dr. Dr. Priya Menon, Pediatrics, Pediatrics. Experience: 16 years. Languages: Malayalam, Bengali. Fee: ₹2482. Available: Wednesday-Wednesday, 10:00 AM - 6:00 PM. Room 143."
+  },
+  {
+    "id": "doctor-38",
+    "category": "doctors",
+    "text": "Dr. Dr. Priya Menon, Anesthesiology, Anesthesiology. Experience: 16 years. Languages: Kannada, Hindi, Telugu. Fee: ₹2090. Available: Tuesday-Wednesday, 9:00 AM - 6:00 PM. Room 441."
+  },
+  {
+    "id": "doctor-39",
+    "category": "doctors",
+    "text": "Dr. Dr. Lakshmi Verma, Anesthesiology, Anesthesiology. Experience: 28 years. Languages: Malayalam, Telugu, Kannada, Bengali. Fee: ₹850. Available: Thursday-Thursday, 9:00 AM - 6:00 PM. Room 523."
+  },
+  {
+    "id": "doctor-40",
+    "category": "doctors",
+    "text": "Dr. Dr. Rahul Nair, Cardiology, Cardiology. Experience: 30 years. Languages: Malayalam, Kannada. Fee: ₹1341. Available: Wednesday-Monday, 11:00 AM - 5:00 PM. Room 245."
+  },
+  {
+    "id": "doctor-41",
+    "category": "doctors",
+    "text": "Dr. Dr. Rohan Mehta, Orthopedics, Orthopedics. Experience: 29 years. Languages: Bengali, Telugu, Gujarati, Marathi. Fee: ₹1328. Available: Friday-Wednesday, 10:00 AM - 5:00 PM. Room 578."
+  },
+  {
+    "id": "doctor-42",
+    "category": "doctors",
+    "text": "Dr. Dr. Deepak Verma, ENT, ENT. Experience: 19 years. Languages: Bengali, Gujarati, Kannada. Fee: ₹498. Available: Friday-Friday, 10:00 AM - 5:00 PM. Room 155."
+  },
+  {
+    "id": "doctor-43",
+    "category": "doctors",
+    "text": "Dr. Dr. Pooja Desai, Orthopedics, Orthopedics. Experience: 7 years. Languages: English, Tamil, Gujarati. Fee: ₹2162. Available: Monday-Monday, 11:00 AM - 6:00 PM. Room 542."
+  },
+  {
+    "id": "doctor-44",
+    "category": "doctors",
+    "text": "Dr. Dr. Meera Chopra, Cardiology, Cardiology. Experience: 10 years. Languages: Hindi, Gujarati. Fee: ₹1501. Available: Saturday-Tuesday, 10:00 AM - 6:00 PM. Room 519."
+  },
+  {
+    "id": "doctor-45",
+    "category": "doctors",
+    "text": "Dr. Dr. Nisha Sharma, General Surgery, General Surgery. Experience: 28 years. Languages: Marathi, Gujarati, Malayalam, English. Fee: ₹1142. Available: Friday-Tuesday, 9:00 AM - 6:00 PM. Room 448."
+  },
+  {
+    "id": "doctor-46",
+    "category": "doctors",
+    "text": "Dr. Dr. Arjun Rao, Gastroenterology, Gastroenterology. Experience: 16 years. Languages: Telugu, Gujarati, Marathi. Fee: ₹2163. Available: Friday-Thursday, 9:00 AM - 4:00 PM. Room 186."
+  },
+  {
+    "id": "doctor-47",
+    "category": "doctors",
+    "text": "Dr. Dr. Deepak Pillai, Endocrinology, Endocrinology. Experience: 9 years. Languages: Marathi, English, Hindi. Fee: ₹981. Available: Monday-Tuesday, 10:00 AM - 7:00 PM. Room 586."
+  },
+  {
+    "id": "doctor-48",
+    "category": "doctors",
+    "text": "Dr. Dr. Sneha Joshi, Pathology, Pathology. Experience: 14 years. Languages: Bengali, Tamil, English. Fee: ₹1631. Available: Monday-Friday, 9:00 AM - 6:00 PM. Room 313."
+  },
+  {
+    "id": "doctor-49",
+    "category": "doctors",
+    "text": "Dr. Dr. Sanjay Shetty, Endocrinology, Endocrinology. Experience: 7 years. Languages: Telugu, Malayalam, Marathi. Fee: ₹2238. Available: Tuesday-Thursday, 9:00 AM - 7:00 PM. Room 211."
+  },
+  {
+    "id": "doctor-50",
+    "category": "doctors",
+    "text": "Dr. Dr. Arjun Gupta, Rheumatology, Rheumatology. Experience: 26 years. Languages: Malayalam, Hindi, English. Fee: ₹1524. Available: Saturday-Thursday, 9:00 AM - 7:00 PM. Room 386."
+  },
+  {
+    "id": "doctor-51",
+    "category": "doctors",
+    "text": "Dr. Dr. Aarav Nair, Oncology, Oncology. Experience: 16 years. Languages: Marathi, Kannada, English, Telugu. Fee: ₹655. Available: Thursday-Wednesday, 9:00 AM - 6:00 PM. Room 586."
+  },
+  {
+    "id": "doctor-52",
+    "category": "doctors",
+    "text": "Dr. Dr. Sneha Kumar, ENT, ENT. Experience: 8 years. Languages: Marathi, Gujarati. Fee: ₹2413. Available: Wednesday-Thursday, 11:00 AM - 6:00 PM. Room 542."
+  },
+  {
+    "id": "doctor-53",
+    "category": "doctors",
+    "text": "Dr. Dr. Nisha Malhotra, Cardiology, Cardiology. Experience: 14 years. Languages: Gujarati, Marathi, English, Bengali. Fee: ₹1745. Available: Friday-Wednesday, 10:00 AM - 6:00 PM. Room 447."
+  },
+  {
+    "id": "doctor-54",
+    "category": "doctors",
+    "text": "Dr. Dr. Pooja Desai, Gastroenterology, Gastroenterology. Experience: 5 years. Languages: Gujarati, English, Bengali. Fee: ₹1474. Available: Friday-Wednesday, 9:00 AM - 5:00 PM. Room 556."
+  },
+  {
+    "id": "doctor-55",
+    "category": "doctors",
+    "text": "Dr. Dr. Nisha Iyer, Dermatology, Dermatology. Experience: 5 years. Languages: English, Marathi. Fee: ₹476. Available: Saturday-Tuesday, 10:00 AM - 4:00 PM. Room 549."
+  },
+  {
+    "id": "doctor-56",
+    "category": "doctors",
+    "text": "Dr. Dr. Shruti Menon, Ophthalmology, Ophthalmology. Experience: 19 years. Languages: Marathi, Hindi, Bengali, Kannada. Fee: ₹2307. Available: Wednesday-Saturday, 10:00 AM - 6:00 PM. Room 271."
+  },
+  {
+    "id": "doctor-57",
+    "category": "doctors",
+    "text": "Dr. Dr. Rohan Rao, ENT, ENT. Experience: 20 years. Languages: Telugu, English, Marathi, Bengali. Fee: ₹996. Available: Saturday-Monday, 9:00 AM - 6:00 PM. Room 383."
+  },
+  {
+    "id": "doctor-58",
+    "category": "doctors",
+    "text": "Dr. Dr. Shruti Malhotra, Pulmonology, Pulmonology. Experience: 29 years. Languages: Marathi, Telugu, Malayalam, Gujarati. Fee: ₹1094. Available: Thursday-Saturday, 9:00 AM - 4:00 PM. Room 525."
+  },
+  {
+    "id": "doctor-59",
+    "category": "doctors",
+    "text": "Dr. Dr. Rohan Menon, Pediatrics, Pediatrics. Experience: 11 years. Languages: Gujarati, Kannada, Malayalam, Telugu. Fee: ₹2260. Available: Wednesday-Thursday, 10:00 AM - 6:00 PM. Room 489."
+  },
+  {
+    "id": "doctor-60",
+    "category": "doctors",
+    "text": "Dr. Dr. Divya Sharma, General Surgery, General Surgery. Experience: 14 years. Languages: Bengali, Kannada, Telugu, Malayalam. Fee: ₹660. Available: Saturday-Saturday, 10:00 AM - 6:00 PM. Room 473."
+  },
+  {
+    "id": "doctor-61",
+    "category": "doctors",
+    "text": "Dr. Dr. Pooja Malhotra, Oncology, Oncology. Experience: 28 years. Languages: Bengali, English, Gujarati. Fee: ₹1264. Available: Thursday-Saturday, 9:00 AM - 4:00 PM. Room 183."
+  },
+  {
+    "id": "doctor-62",
+    "category": "doctors",
+    "text": "Dr. Dr. Karthik Singh, Rheumatology, Rheumatology. Experience: 28 years. Languages: English, Telugu, Malayalam, Hindi. Fee: ₹1182. Available: Friday-Saturday, 10:00 AM - 7:00 PM. Room 102."
+  },
+  {
+    "id": "doctor-63",
+    "category": "doctors",
+    "text": "Dr. Dr. Aarav Rao, Pathology, Pathology. Experience: 18 years. Languages: Malayalam, Marathi, Kannada. Fee: ₹708. Available: Thursday-Saturday, 9:00 AM - 7:00 PM. Room 514."
+  },
+  {
+    "id": "doctor-64",
+    "category": "doctors",
+    "text": "Dr. Dr. Aditya Banerjee, Gastroenterology, Gastroenterology. Experience: 28 years. Languages: Bengali, Telugu, Malayalam, Kannada. Fee: ₹1456. Available: Tuesday-Monday, 11:00 AM - 7:00 PM. Room 518."
+  },
+  {
+    "id": "doctor-65",
+    "category": "doctors",
+    "text": "Dr. Dr. Aarav Chopra, Ophthalmology, Ophthalmology. Experience: 9 years. Languages: Tamil, English, Telugu. Fee: ₹1524. Available: Wednesday-Monday, 9:00 AM - 7:00 PM. Room 566."
+  },
+  {
+    "id": "doctor-66",
+    "category": "doctors",
+    "text": "Dr. Dr. Shruti Kumar, Radiology, Radiology. Experience: 24 years. Languages: Gujarati, Marathi, Tamil. Fee: ₹2136. Available: Tuesday-Wednesday, 11:00 AM - 5:00 PM. Room 226."
+  },
+  {
+    "id": "doctor-67",
+    "category": "doctors",
+    "text": "Dr. Dr. Ananya Das, Rheumatology, Rheumatology. Experience: 22 years. Languages: Marathi, Malayalam, Kannada. Fee: ₹2239. Available: Monday-Tuesday, 11:00 AM - 7:00 PM. Room 192."
+  },
+  {
+    "id": "doctor-68",
+    "category": "doctors",
+    "text": "Dr. Dr. Vikram Nair, General Surgery, General Surgery. Experience: 23 years. Languages: Kannada, Marathi, Bengali, Gujarati. Fee: ₹693. Available: Saturday-Friday, 9:00 AM - 7:00 PM. Room 238."
+  },
+  {
+    "id": "doctor-69",
+    "category": "doctors",
+    "text": "Dr. Dr. Sneha Nair, Cardiology, Cardiology. Experience: 22 years. Languages: Kannada, Gujarati, Marathi, Malayalam. Fee: ₹2294. Available: Monday-Monday, 9:00 AM - 5:00 PM. Room 475."
+  },
+  {
+    "id": "doctor-70",
+    "category": "doctors",
+    "text": "Dr. Dr. Kavya Shetty, Radiology, Radiology. Experience: 23 years. Languages: English, Kannada, Hindi. Fee: ₹1699. Available: Saturday-Wednesday, 9:00 AM - 5:00 PM. Room 351."
+  },
+  {
+    "id": "doctor-71",
+    "category": "doctors",
+    "text": "Dr. Dr. Shruti Verma, Urology, Urology. Experience: 27 years. Languages: Bengali, Kannada, English, Marathi. Fee: ₹1298. Available: Monday-Tuesday, 11:00 AM - 6:00 PM. Room 164."
+  },
+  {
+    "id": "doctor-72",
+    "category": "doctors",
+    "text": "Dr. Dr. Sanjay Chopra, Orthopedics, Orthopedics. Experience: 28 years. Languages: Gujarati, Marathi. Fee: ₹987. Available: Monday-Monday, 9:00 AM - 5:00 PM. Room 584."
+  },
+  {
+    "id": "doctor-73",
+    "category": "doctors",
+    "text": "Dr. Dr. Divya Das, Neurology, Neurology. Experience: 7 years. Languages: English, Gujarati, Bengali, Telugu. Fee: ₹417. Available: Wednesday-Thursday, 9:00 AM - 6:00 PM. Room 307."
+  },
+  {
+    "id": "doctor-74",
+    "category": "doctors",
+    "text": "Dr. Dr. Nisha Iyer, Oncology, Oncology. Experience: 6 years. Languages: Gujarati, Marathi, Bengali, English. Fee: ₹1482. Available: Wednesday-Wednesday, 9:00 AM - 5:00 PM. Room 418."
+  },
+  {
+    "id": "doctor-75",
+    "category": "doctors",
+    "text": "Dr. Dr. Ananya Iyer, Nephrology, Nephrology. Experience: 27 years. Languages: Malayalam, Telugu, Gujarati. Fee: ₹1803. Available: Saturday-Wednesday, 10:00 AM - 5:00 PM. Room 385."
+  },
+  {
+    "id": "doctor-76",
+    "category": "doctors",
+    "text": "Dr. Dr. Karthik Verma, Urology, Urology. Experience: 25 years. Languages: Malayalam, Hindi, Gujarati. Fee: ₹2185. Available: Tuesday-Friday, 10:00 AM - 4:00 PM. Room 406."
+  },
+  {
+    "id": "doctor-77",
+    "category": "doctors",
+    "text": "Dr. Dr. Rohan Nair, Neurology, Neurology. Experience: 18 years. Languages: Tamil, Malayalam, English. Fee: ₹1127. Available: Saturday-Saturday, 9:00 AM - 7:00 PM. Room 247."
+  },
+  {
+    "id": "doctor-78",
+    "category": "doctors",
+    "text": "Dr. Dr. Arjun Joshi, Gastroenterology, Gastroenterology. Experience: 4 years. Languages: Tamil, Marathi, English. Fee: ₹1874. Available: Thursday-Thursday, 10:00 AM - 5:00 PM. Room 422."
+  },
+  {
+    "id": "doctor-79",
+    "category": "doctors",
+    "text": "Dr. Dr. Pooja Banerjee, Ophthalmology, Ophthalmology. Experience: 6 years. Languages: Marathi, Malayalam, Gujarati. Fee: ₹1752. Available: Tuesday-Thursday, 11:00 AM - 7:00 PM. Room 295."
+  },
+  {
+    "id": "doctor-80",
+    "category": "doctors",
+    "text": "Dr. Dr. Deepak Desai, Urology, Urology. Experience: 7 years. Languages: Telugu, Gujarati. Fee: ₹911. Available: Thursday-Friday, 10:00 AM - 4:00 PM. Room 335."
+  },
+  {
+    "id": "doctor-81",
+    "category": "doctors",
+    "text": "Dr. Dr. Rohan Banerjee, Oncology, Oncology. Experience: 18 years. Languages: Tamil, Telugu, English. Fee: ₹1206. Available: Tuesday-Wednesday, 11:00 AM - 6:00 PM. Room 281."
+  },
+  {
+    "id": "doctor-82",
+    "category": "doctors",
+    "text": "Dr. Dr. Pooja Sharma, Anesthesiology, Anesthesiology. Experience: 12 years. Languages: English, Gujarati. Fee: ₹1774. Available: Wednesday-Saturday, 9:00 AM - 5:00 PM. Room 369."
+  },
+  {
+    "id": "doctor-83",
+    "category": "doctors",
+    "text": "Dr. Dr. Rahul Sharma, Ophthalmology, Ophthalmology. Experience: 3 years. Languages: English, Telugu, Bengali, Marathi. Fee: ₹2431. Available: Monday-Monday, 10:00 AM - 5:00 PM. Room 427."
+  },
+  {
+    "id": "doctor-84",
+    "category": "doctors",
+    "text": "Dr. Dr. Vikram Reddy, General Surgery, General Surgery. Experience: 6 years. Languages: English, Tamil. Fee: ₹693. Available: Monday-Friday, 10:00 AM - 7:00 PM. Room 468."
+  },
+  {
+    "id": "doctor-85",
+    "category": "doctors",
+    "text": "Dr. Dr. Nisha Pillai, Orthopedics, Orthopedics. Experience: 21 years. Languages: Malayalam, Hindi, Kannada, Gujarati. Fee: ₹1932. Available: Thursday-Wednesday, 9:00 AM - 4:00 PM. Room 144."
+  },
+  {
+    "id": "doctor-86",
+    "category": "doctors",
+    "text": "Dr. Dr. Aditya Shetty, Ophthalmology, Ophthalmology. Experience: 11 years. Languages: Bengali, Tamil, Hindi. Fee: ₹799. Available: Friday-Wednesday, 11:00 AM - 5:00 PM. Room 462."
+  },
+  {
+    "id": "doctor-87",
+    "category": "doctors",
+    "text": "Dr. Dr. Nikhil Pillai, Gastroenterology, Gastroenterology. Experience: 19 years. Languages: Malayalam, Bengali. Fee: ₹1638. Available: Wednesday-Wednesday, 10:00 AM - 7:00 PM. Room 231."
+  },
+  {
+    "id": "doctor-88",
+    "category": "doctors",
+    "text": "Dr. Dr. Aditya Shetty, Dermatology, Dermatology. Experience: 15 years. Languages: Gujarati, Bengali, English. Fee: ₹510. Available: Tuesday-Thursday, 9:00 AM - 5:00 PM. Room 271."
+  },
+  {
+    "id": "doctor-89",
+    "category": "doctors",
+    "text": "Dr. Dr. Vikram Kumar, General Surgery, General Surgery. Experience: 21 years. Languages: Marathi, Gujarati, Hindi. Fee: ₹1406. Available: Thursday-Saturday, 11:00 AM - 6:00 PM. Room 563."
+  },
+  {
+    "id": "doctor-90",
+    "category": "doctors",
+    "text": "Dr. Dr. Karthik Kumar, General Surgery, General Surgery. Experience: 23 years. Languages: Tamil, Malayalam, Telugu. Fee: ₹1772. Available: Friday-Monday, 9:00 AM - 5:00 PM. Room 266."
+  },
+  {
+    "id": "doctor-91",
+    "category": "doctors",
+    "text": "Dr. Dr. Sneha Mehta, Pediatrics, Pediatrics. Experience: 21 years. Languages: Gujarati, Malayalam, English, Telugu. Fee: ₹2417. Available: Thursday-Wednesday, 9:00 AM - 5:00 PM. Room 368."
+  },
+  {
+    "id": "doctor-92",
+    "category": "doctors",
+    "text": "Dr. Dr. Lakshmi Menon, Pulmonology, Pulmonology. Experience: 17 years. Languages: Kannada, Telugu, Hindi. Fee: ₹727. Available: Tuesday-Wednesday, 11:00 AM - 4:00 PM. Room 165."
+  },
+  {
+    "id": "doctor-93",
+    "category": "doctors",
+    "text": "Dr. Dr. Sneha Banerjee, Cardiology, Cardiology. Experience: 22 years. Languages: Hindi, Telugu. Fee: ₹1930. Available: Friday-Friday, 11:00 AM - 7:00 PM. Room 473."
+  },
+  {
+    "id": "doctor-94",
+    "category": "doctors",
+    "text": "Dr. Dr. Deepak Nair, Anesthesiology, Anesthesiology. Experience: 8 years. Languages: Bengali, Tamil. Fee: ₹652. Available: Friday-Wednesday, 11:00 AM - 4:00 PM. Room 436."
+  },
+  {
+    "id": "doctor-95",
+    "category": "doctors",
+    "text": "Dr. Dr. Shruti Sharma, General Surgery, General Surgery. Experience: 29 years. Languages: Gujarati, English, Tamil, Hindi. Fee: ₹1108. Available: Saturday-Thursday, 9:00 AM - 5:00 PM. Room 398."
+  },
+  {
+    "id": "doctor-96",
+    "category": "doctors",
+    "text": "Dr. Dr. Lakshmi Desai, Nephrology, Nephrology. Experience: 23 years. Languages: Tamil, Bengali, Malayalam, Kannada. Fee: ₹2231. Available: Friday-Wednesday, 11:00 AM - 7:00 PM. Room 409."
+  },
+  {
+    "id": "doctor-97",
+    "category": "doctors",
+    "text": "Dr. Dr. Aarav Reddy, Anesthesiology, Anesthesiology. Experience: 8 years. Languages: Marathi, Malayalam. Fee: ₹1655. Available: Saturday-Tuesday, 9:00 AM - 4:00 PM. Room 535."
+  },
+  {
+    "id": "doctor-98",
+    "category": "doctors",
+    "text": "Dr. Dr. Lakshmi Verma, Rheumatology, Rheumatology. Experience: 18 years. Languages: Malayalam, Telugu, Hindi, Bengali. Fee: ₹1790. Available: Wednesday-Friday, 9:00 AM - 4:00 PM. Room 225."
+  },
+  {
+    "id": "doctor-99",
+    "category": "doctors",
+    "text": "Dr. Dr. Sneha Gupta, Gastroenterology, Gastroenterology. Experience: 26 years. Languages: English, Malayalam. Fee: ₹1547. Available: Friday-Saturday, 11:00 AM - 5:00 PM. Room 259."
+  },
+  {
+    "id": "dept-0",
+    "category": "departments",
+    "text": "Cardiology department. Cardiology department providing comprehensive diagnosis and treatment.. Floor: 1st Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Consultation, Therapy, Emergency Care."
+  },
+  {
+    "id": "dept-1",
+    "category": "departments",
+    "text": "Orthopedics department. Orthopedics department providing comprehensive diagnosis and treatment.. Floor: 2rd Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Diagnostics, Surgery, Follow-up."
+  },
+  {
+    "id": "dept-2",
+    "category": "departments",
+    "text": "Pediatrics department. Pediatrics department providing comprehensive diagnosis and treatment.. Floor: 3nd Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Therapy, Follow-up, Surgery."
+  },
+  {
+    "id": "dept-3",
+    "category": "departments",
+    "text": "Neurology department. Neurology department providing comprehensive diagnosis and treatment.. Floor: 4th Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Follow-up, Surgery, Emergency Care."
+  },
+  {
+    "id": "dept-4",
+    "category": "departments",
+    "text": "Dermatology department. Dermatology department providing comprehensive diagnosis and treatment.. Floor: 5nd Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Surgery, Diagnostics, Consultation."
+  },
+  {
+    "id": "dept-5",
+    "category": "departments",
+    "text": "Gynecology department. Gynecology department providing comprehensive diagnosis and treatment.. Floor: 1th Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Surgery, Therapy, Diagnostics."
+  },
+  {
+    "id": "dept-6",
+    "category": "departments",
+    "text": "Oncology department. Oncology department providing comprehensive diagnosis and treatment.. Floor: 2rd Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Consultation, Follow-up, Diagnostics."
+  },
+  {
+    "id": "dept-7",
+    "category": "departments",
+    "text": "Urology department. Urology department providing comprehensive diagnosis and treatment.. Floor: 3st Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Follow-up, Diagnostics, Emergency Care."
+  },
+  {
+    "id": "dept-8",
+    "category": "departments",
+    "text": "ENT department. ENT department providing comprehensive diagnosis and treatment.. Floor: 4st Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Follow-up, Diagnostics, Emergency Care."
+  },
+  {
+    "id": "dept-9",
+    "category": "departments",
+    "text": "Ophthalmology department. Ophthalmology department providing comprehensive diagnosis and treatment.. Floor: 5st Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Therapy, Consultation, Surgery."
+  },
+  {
+    "id": "dept-10",
+    "category": "departments",
+    "text": "Psychiatry department. Psychiatry department providing comprehensive diagnosis and treatment.. Floor: 1st Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Consultation, Surgery, Emergency Care."
+  },
+  {
+    "id": "dept-11",
+    "category": "departments",
+    "text": "Gastroenterology department. Gastroenterology department providing comprehensive diagnosis and treatment.. Floor: 2nd Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Diagnostics, Emergency Care, Follow-up."
+  },
+  {
+    "id": "dept-12",
+    "category": "departments",
+    "text": "Nephrology department. Nephrology department providing comprehensive diagnosis and treatment.. Floor: 3st Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Therapy, Surgery, Emergency Care."
+  },
+  {
+    "id": "dept-13",
+    "category": "departments",
+    "text": "Pulmonology department. Pulmonology department providing comprehensive diagnosis and treatment.. Floor: 4rd Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Therapy, Diagnostics, Consultation."
+  },
+  {
+    "id": "dept-14",
+    "category": "departments",
+    "text": "Endocrinology department. Endocrinology department providing comprehensive diagnosis and treatment.. Floor: 5rd Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Surgery, Diagnostics, Therapy."
+  },
+  {
+    "id": "dept-15",
+    "category": "departments",
+    "text": "Rheumatology department. Rheumatology department providing comprehensive diagnosis and treatment.. Floor: 1rd Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Consultation, Diagnostics, Follow-up."
+  },
+  {
+    "id": "dept-16",
+    "category": "departments",
+    "text": "General Surgery department. General Surgery department providing comprehensive diagnosis and treatment.. Floor: 2nd Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Surgery, Emergency Care, Consultation."
+  },
+  {
+    "id": "dept-17",
+    "category": "departments",
+    "text": "Anesthesiology department. Anesthesiology department providing comprehensive diagnosis and treatment.. Floor: 3rd Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Diagnostics, Therapy, Consultation."
+  },
+  {
+    "id": "dept-18",
+    "category": "departments",
+    "text": "Radiology department. Radiology department providing comprehensive diagnosis and treatment.. Floor: 4st Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Consultation, Emergency Care, Surgery."
+  },
+  {
+    "id": "dept-19",
+    "category": "departments",
+    "text": "Pathology department. Pathology department providing comprehensive diagnosis and treatment.. Floor: 5st Floor. Hours: Mon-Sat 8:00 AM - 8:00 PM. Services: Surgery, Consultation, Therapy."
+  },
+  {
+    "id": "faq-0",
+    "category": "faqs",
+    "text": "Q: Is parking available? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-1",
+    "category": "faqs",
+    "text": "Q: Is parking available? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-2",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-3",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-4",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-5",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-6",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-7",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-8",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-9",
+    "category": "faqs",
+    "text": "Q: How long for lab reports? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-10",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (10)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-11",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (11)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-12",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (12)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-13",
+    "category": "faqs",
+    "text": "Q: Is parking available (13)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-14",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (14)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-15",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (15)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-16",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (16)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-17",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (17)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-18",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (18)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-19",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (19)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-20",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (20)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-21",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (21)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-22",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (22)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-23",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (23)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-24",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (24)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-25",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (25)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-26",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (26)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-27",
+    "category": "faqs",
+    "text": "Q: Is parking available (27)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-28",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (28)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-29",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (29)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-30",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (30)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-31",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (31)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-32",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (32)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-33",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (33)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-34",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (34)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-35",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (35)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-36",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (36)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-37",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (37)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-38",
+    "category": "faqs",
+    "text": "Q: Is parking available (38)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-39",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (39)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-40",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (40)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-41",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (41)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-42",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (42)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-43",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (43)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-44",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (44)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-45",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (45)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-46",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (46)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-47",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (47)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-48",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (48)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-49",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (49)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-50",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (50)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-51",
+    "category": "faqs",
+    "text": "Q: Is parking available (51)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-52",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (52)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-53",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (53)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-54",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (54)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-55",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (55)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-56",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (56)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-57",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (57)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-58",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (58)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-59",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (59)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-60",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (60)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-61",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (61)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-62",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (62)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-63",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (63)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-64",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (64)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-65",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (65)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-66",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (66)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-67",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (67)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-68",
+    "category": "faqs",
+    "text": "Q: Is parking available (68)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-69",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (69)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-70",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (70)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-71",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (71)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-72",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (72)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-73",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (73)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-74",
+    "category": "faqs",
+    "text": "Q: Is parking available (74)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-75",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (75)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-76",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (76)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-77",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (77)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-78",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (78)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-79",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (79)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-80",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (80)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-81",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (81)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-82",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (82)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-83",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (83)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-84",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (84)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-85",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (85)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-86",
+    "category": "faqs",
+    "text": "Q: Is parking available (86)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-87",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (87)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-88",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (88)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-89",
+    "category": "faqs",
+    "text": "Q: Is parking available (89)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-90",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (90)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-91",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (91)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-92",
+    "category": "faqs",
+    "text": "Q: Is parking available (92)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-93",
+    "category": "faqs",
+    "text": "Q: Is parking available (93)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-94",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (94)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-95",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (95)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-96",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (96)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-97",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (97)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-98",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (98)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-99",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (99)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-100",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (100)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-101",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (101)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-102",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (102)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-103",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (103)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-104",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (104)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-105",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (105)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-106",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (106)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-107",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (107)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-108",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (108)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-109",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (109)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-110",
+    "category": "faqs",
+    "text": "Q: Is parking available (110)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-111",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (111)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-112",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (112)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-113",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (113)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-114",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (114)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-115",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (115)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-116",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (116)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-117",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (117)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-118",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (118)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-119",
+    "category": "faqs",
+    "text": "Q: Is parking available (119)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-120",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (120)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-121",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (121)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-122",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (122)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-123",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (123)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-124",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (124)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-125",
+    "category": "faqs",
+    "text": "Q: Is parking available (125)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-126",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (126)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-127",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (127)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-128",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (128)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-129",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (129)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-130",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (130)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-131",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (131)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-132",
+    "category": "faqs",
+    "text": "Q: Is parking available (132)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-133",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (133)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-134",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (134)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-135",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (135)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-136",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (136)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-137",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (137)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-138",
+    "category": "faqs",
+    "text": "Q: Is parking available (138)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-139",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (139)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-140",
+    "category": "faqs",
+    "text": "Q: Is parking available (140)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-141",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (141)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-142",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (142)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-143",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (143)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-144",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (144)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-145",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (145)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-146",
+    "category": "faqs",
+    "text": "Q: Is parking available (146)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-147",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (147)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-148",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (148)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-149",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (149)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-150",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (150)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-151",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (151)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-152",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (152)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-153",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (153)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-154",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (154)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-155",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (155)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-156",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (156)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-157",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (157)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-158",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (158)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-159",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (159)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-160",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (160)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-161",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (161)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-162",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (162)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-163",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (163)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-164",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (164)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-165",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (165)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-166",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (166)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-167",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (167)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-168",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (168)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-169",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (169)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-170",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (170)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-171",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (171)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-172",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (172)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-173",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (173)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-174",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (174)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-175",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (175)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-176",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (176)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-177",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (177)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-178",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (178)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-179",
+    "category": "faqs",
+    "text": "Q: Is parking available (179)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-180",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (180)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-181",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (181)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-182",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (182)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-183",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (183)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-184",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (184)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-185",
+    "category": "faqs",
+    "text": "Q: Is parking available (185)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-186",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (186)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-187",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (187)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-188",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (188)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-189",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (189)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-190",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (190)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-191",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (191)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-192",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (192)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-193",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (193)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-194",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (194)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-195",
+    "category": "faqs",
+    "text": "Q: Is parking available (195)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-196",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (196)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-197",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (197)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-198",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (198)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-199",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (199)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-200",
+    "category": "faqs",
+    "text": "Q: Is parking available (200)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-201",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (201)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-202",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (202)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-203",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (203)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-204",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (204)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-205",
+    "category": "faqs",
+    "text": "Q: Is parking available (205)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-206",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (206)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-207",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (207)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-208",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (208)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-209",
+    "category": "faqs",
+    "text": "Q: Is parking available (209)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-210",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (210)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-211",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (211)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-212",
+    "category": "faqs",
+    "text": "Q: Is parking available (212)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-213",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (213)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-214",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (214)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-215",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (215)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-216",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (216)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-217",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (217)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-218",
+    "category": "faqs",
+    "text": "Q: Is parking available (218)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-219",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (219)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-220",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (220)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-221",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (221)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-222",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (222)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-223",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (223)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-224",
+    "category": "faqs",
+    "text": "Q: Is parking available (224)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-225",
+    "category": "faqs",
+    "text": "Q: Is parking available (225)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-226",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (226)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-227",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (227)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-228",
+    "category": "faqs",
+    "text": "Q: Is parking available (228)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-229",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (229)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-230",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (230)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-231",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (231)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-232",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (232)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-233",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (233)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-234",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (234)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-235",
+    "category": "faqs",
+    "text": "Q: Is parking available (235)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-236",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (236)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-237",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (237)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-238",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (238)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-239",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (239)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-240",
+    "category": "faqs",
+    "text": "Q: Is parking available (240)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-241",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (241)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-242",
+    "category": "faqs",
+    "text": "Q: Is parking available (242)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-243",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (243)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-244",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (244)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-245",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (245)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-246",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (246)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-247",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (247)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-248",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (248)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-249",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (249)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-250",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (250)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-251",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (251)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-252",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (252)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-253",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (253)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-254",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (254)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-255",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (255)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-256",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (256)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-257",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (257)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-258",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (258)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-259",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (259)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-260",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (260)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-261",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (261)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-262",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (262)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-263",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (263)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-264",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (264)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-265",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (265)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-266",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (266)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-267",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (267)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-268",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (268)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-269",
+    "category": "faqs",
+    "text": "Q: How long for lab reports (269)? A: Routine tests: 4-8 hours. Specialized tests: 24-48 hours."
+  },
+  {
+    "id": "faq-270",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (270)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-271",
+    "category": "faqs",
+    "text": "Q: Do you have wheelchair access (271)? A: Yes, full wheelchair accessibility with ramps and elevators."
+  },
+  {
+    "id": "faq-272",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (272)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-273",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (273)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-274",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (274)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-275",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (275)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-276",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (276)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-277",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (277)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-278",
+    "category": "faqs",
+    "text": "Q: Where is the blood bank (278)? A: Ground Floor, Block B. Open Mon-Sat 9 AM - 5 PM."
+  },
+  {
+    "id": "faq-279",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (279)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-280",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (280)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-281",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (281)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-282",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (282)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-283",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (283)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-284",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (284)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-285",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (285)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-286",
+    "category": "faqs",
+    "text": "Q: Where is the pharmacy (286)? A: Ground Floor, near main lobby. Open 24/7."
+  },
+  {
+    "id": "faq-287",
+    "category": "faqs",
+    "text": "Q: Is parking available (287)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-288",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (288)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-289",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (289)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-290",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (290)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-291",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (291)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-292",
+    "category": "faqs",
+    "text": "Q: Is parking available (292)? A: Yes, 500+ parking slots. First 2 hours free for patients."
+  },
+  {
+    "id": "faq-293",
+    "category": "faqs",
+    "text": "Q: Is emergency open 24 hours (293)? A: Yes, Emergency Department is open 24/7 at Ground Floor, Gate 2."
+  },
+  {
+    "id": "faq-294",
+    "category": "faqs",
+    "text": "Q: Is teleconsultation available (294)? A: Yes, book teleconsultation when scheduling appointments."
+  },
+  {
+    "id": "faq-295",
+    "category": "faqs",
+    "text": "Q: Do you accept Star Health insurance (295)? A: Yes, Star Health and 19+ other insurers are accepted."
+  },
+  {
+    "id": "faq-296",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (296)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-297",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (297)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "faq-298",
+    "category": "faqs",
+    "text": "Q: How do I book an appointment (298)? A: Book online via Appointments page, call +91-80-5555-0100, or visit reception."
+  },
+  {
+    "id": "faq-299",
+    "category": "faqs",
+    "text": "Q: What are the OPD timings (299)? A: Monday-Saturday 8:00 AM - 8:00 PM. Sunday 9:00 AM - 1:00 PM."
+  },
+  {
+    "id": "lab-0",
+    "category": "lab",
+    "text": "HbA1c (HBA1C-0): ₹450, 4 hours. HbA1c diagnostic test"
+  },
+  {
+    "id": "lab-1",
+    "category": "lab",
+    "text": "Complete Blood Count (CBC-1): ₹350, 4 hours. Complete Blood Count diagnostic test"
+  },
+  {
+    "id": "lab-2",
+    "category": "lab",
+    "text": "CT Scan Abdomen (CT-A-2): ₹5500, 12 hours. CT Scan Abdomen diagnostic test"
+  },
+  {
+    "id": "lab-3",
+    "category": "lab",
+    "text": "Liver Function Test (LFT-3): ₹550, 6 hours. Liver Function Test diagnostic test"
+  },
+  {
+    "id": "lab-4",
+    "category": "lab",
+    "text": "Vitamin B12 (VITB12-4): ₹900, 24 hours. Vitamin B12 diagnostic test"
+  },
+  {
+    "id": "lab-5",
+    "category": "lab",
+    "text": "MRI Brain (MRI-B-5): ₹8500, 24 hours. MRI Brain diagnostic test"
+  },
+  {
+    "id": "lab-6",
+    "category": "lab",
+    "text": "Thyroid Profile (THY-6): ₹750, 8 hours. Thyroid Profile diagnostic test"
+  },
+  {
+    "id": "lab-7",
+    "category": "lab",
+    "text": "HbA1c (HBA1C-7): ₹450, 4 hours. HbA1c diagnostic test"
+  },
+  {
+    "id": "lab-8",
+    "category": "lab",
+    "text": "ECG (ECG-8): ₹300, 30 min. ECG diagnostic test"
+  },
+  {
+    "id": "lab-9",
+    "category": "lab",
+    "text": "Kidney Function Test (KFT-9): ₹500, 6 hours. Kidney Function Test diagnostic test"
+  },
+  {
+    "id": "lab-10",
+    "category": "lab",
+    "text": "X-Ray Chest (XRC-10): ₹400, 1 hour. X-Ray Chest diagnostic test"
+  },
+  {
+    "id": "lab-11",
+    "category": "lab",
+    "text": "HbA1c (HBA1C-11): ₹450, 4 hours. HbA1c diagnostic test"
+  },
+  {
+    "id": "lab-12",
+    "category": "lab",
+    "text": "Thyroid Profile (THY-12): ₹750, 8 hours. Thyroid Profile diagnostic test"
+  },
+  {
+    "id": "lab-13",
+    "category": "lab",
+    "text": "Echo Cardiography (ECHO-13): ₹2500, 2 hours. Echo Cardiography diagnostic test"
+  },
+  {
+    "id": "lab-14",
+    "category": "lab",
+    "text": "HbA1c (HBA1C-14): ₹450, 4 hours. HbA1c diagnostic test"
+  },
+  {
+    "id": "lab-15",
+    "category": "lab",
+    "text": "CT Scan Abdomen (CT-A-15): ₹5500, 12 hours. CT Scan Abdomen diagnostic test"
+  },
+  {
+    "id": "lab-16",
+    "category": "lab",
+    "text": "Kidney Function Test (KFT-16): ₹500, 6 hours. Kidney Function Test diagnostic test"
+  },
+  {
+    "id": "lab-17",
+    "category": "lab",
+    "text": "Echo Cardiography (ECHO-17): ₹2500, 2 hours. Echo Cardiography diagnostic test"
+  },
+  {
+    "id": "lab-18",
+    "category": "lab",
+    "text": "MRI Brain (MRI-B-18): ₹8500, 24 hours. MRI Brain diagnostic test"
+  },
+  {
+    "id": "lab-19",
+    "category": "lab",
+    "text": "Kidney Function Test (KFT-19): ₹500, 6 hours. Kidney Function Test diagnostic test"
+  },
+  {
+    "id": "lab-20",
+    "category": "lab",
+    "text": "Complete Blood Count (CBC-20): ₹350, 4 hours. Complete Blood Count diagnostic test"
+  },
+  {
+    "id": "lab-21",
+    "category": "lab",
+    "text": "Lipid Profile (LIPID-21): ₹600, 6 hours. Lipid Profile diagnostic test"
+  },
+  {
+    "id": "lab-22",
+    "category": "lab",
+    "text": "X-Ray Chest (XRC-22): ₹400, 1 hour. X-Ray Chest diagnostic test"
+  },
+  {
+    "id": "lab-23",
+    "category": "lab",
+    "text": "MRI Brain (MRI-B-23): ₹8500, 24 hours. MRI Brain diagnostic test"
+  },
+  {
+    "id": "lab-24",
+    "category": "lab",
+    "text": "Liver Function Test (LFT-24): ₹550, 6 hours. Liver Function Test diagnostic test"
+  },
+  {
+    "id": "lab-25",
+    "category": "lab",
+    "text": "Vitamin D (VITD-25): ₹1200, 24 hours. Vitamin D diagnostic test"
+  },
+  {
+    "id": "lab-26",
+    "category": "lab",
+    "text": "PSA (PSA-26): ₹800, 24 hours. PSA diagnostic test"
+  },
+  {
+    "id": "lab-27",
+    "category": "lab",
+    "text": "Kidney Function Test (KFT-27): ₹500, 6 hours. Kidney Function Test diagnostic test"
+  },
+  {
+    "id": "lab-28",
+    "category": "lab",
+    "text": "Urine Routine (URINE-28): ₹200, 2 hours. Urine Routine diagnostic test"
+  },
+  {
+    "id": "lab-29",
+    "category": "lab",
+    "text": "Kidney Function Test (KFT-29): ₹500, 6 hours. Kidney Function Test diagnostic test"
+  },
+  {
+    "id": "lab-30",
+    "category": "lab",
+    "text": "Lipid Profile (LIPID-30): ₹600, 6 hours. Lipid Profile diagnostic test"
+  },
+  {
+    "id": "lab-31",
+    "category": "lab",
+    "text": "Urine Routine (URINE-31): ₹200, 2 hours. Urine Routine diagnostic test"
+  },
+  {
+    "id": "lab-32",
+    "category": "lab",
+    "text": "ECG (ECG-32): ₹300, 30 min. ECG diagnostic test"
+  },
+  {
+    "id": "lab-33",
+    "category": "lab",
+    "text": "Vitamin B12 (VITB12-33): ₹900, 24 hours. Vitamin B12 diagnostic test"
+  },
+  {
+    "id": "lab-34",
+    "category": "lab",
+    "text": "MRI Brain (MRI-B-34): ₹8500, 24 hours. MRI Brain diagnostic test"
+  },
+  {
+    "id": "lab-35",
+    "category": "lab",
+    "text": "CT Scan Abdomen (CT-A-35): ₹5500, 12 hours. CT Scan Abdomen diagnostic test"
+  },
+  {
+    "id": "lab-36",
+    "category": "lab",
+    "text": "PSA (PSA-36): ₹800, 24 hours. PSA diagnostic test"
+  },
+  {
+    "id": "lab-37",
+    "category": "lab",
+    "text": "ECG (ECG-37): ₹300, 30 min. ECG diagnostic test"
+  },
+  {
+    "id": "lab-38",
+    "category": "lab",
+    "text": "Complete Blood Count (CBC-38): ₹350, 4 hours. Complete Blood Count diagnostic test"
+  },
+  {
+    "id": "lab-39",
+    "category": "lab",
+    "text": "HbA1c (HBA1C-39): ₹450, 4 hours. HbA1c diagnostic test"
+  },
+  {
+    "id": "lab-40",
+    "category": "lab",
+    "text": "Vitamin B12 (VITB12-40): ₹900, 24 hours. Vitamin B12 diagnostic test"
+  },
+  {
+    "id": "lab-41",
+    "category": "lab",
+    "text": "Vitamin B12 (VITB12-41): ₹900, 24 hours. Vitamin B12 diagnostic test"
+  },
+  {
+    "id": "lab-42",
+    "category": "lab",
+    "text": "Echo Cardiography (ECHO-42): ₹2500, 2 hours. Echo Cardiography diagnostic test"
+  },
+  {
+    "id": "lab-43",
+    "category": "lab",
+    "text": "Echo Cardiography (ECHO-43): ₹2500, 2 hours. Echo Cardiography diagnostic test"
+  },
+  {
+    "id": "lab-44",
+    "category": "lab",
+    "text": "MRI Brain (MRI-B-44): ₹8500, 24 hours. MRI Brain diagnostic test"
+  },
+  {
+    "id": "lab-45",
+    "category": "lab",
+    "text": "MRI Brain (MRI-B-45): ₹8500, 24 hours. MRI Brain diagnostic test"
+  },
+  {
+    "id": "lab-46",
+    "category": "lab",
+    "text": "CT Scan Abdomen (CT-A-46): ₹5500, 12 hours. CT Scan Abdomen diagnostic test"
+  },
+  {
+    "id": "lab-47",
+    "category": "lab",
+    "text": "MRI Brain (MRI-B-47): ₹8500, 24 hours. MRI Brain diagnostic test"
+  },
+  {
+    "id": "lab-48",
+    "category": "lab",
+    "text": "Complete Blood Count (CBC-48): ₹350, 4 hours. Complete Blood Count diagnostic test"
+  },
+  {
+    "id": "lab-49",
+    "category": "lab",
+    "text": "MRI Brain (MRI-B-49): ₹8500, 24 hours. MRI Brain diagnostic test"
+  },
+  {
+    "id": "med-0",
+    "category": "pharmacy",
+    "text": "Paracetamol 500mg #1 (Acetaminophen): ₹2, stock: 40. Rx: not required."
+  },
+  {
+    "id": "med-1",
+    "category": "pharmacy",
+    "text": "Paracetamol 500mg #2 (Acetaminophen): ₹2, stock: 35. Rx: not required."
+  },
+  {
+    "id": "med-2",
+    "category": "pharmacy",
+    "text": "Amoxicillin 500mg #3 (Amoxicillin): ₹15, stock: 7. Rx: required."
+  },
+  {
+    "id": "med-3",
+    "category": "pharmacy",
+    "text": "Cetirizine 10mg #4 (Cetirizine): ₹3, stock: 44. Rx: not required."
+  },
+  {
+    "id": "med-4",
+    "category": "pharmacy",
+    "text": "Insulin Glargine #5 (Insulin): ₹650, stock: 202. Rx: required."
+  },
+  {
+    "id": "med-5",
+    "category": "pharmacy",
+    "text": "Metformin 500mg #6 (Metformin): ₹5, stock: 484. Rx: required."
+  },
+  {
+    "id": "med-6",
+    "category": "pharmacy",
+    "text": "Amlodipine 5mg #7 (Amlodipine): ₹6, stock: 31. Rx: required."
+  },
+  {
+    "id": "med-7",
+    "category": "pharmacy",
+    "text": "Amlodipine 5mg #8 (Amlodipine): ₹6, stock: 222. Rx: required."
+  },
+  {
+    "id": "med-8",
+    "category": "pharmacy",
+    "text": "Cetirizine 10mg #9 (Cetirizine): ₹3, stock: 227. Rx: not required."
+  },
+  {
+    "id": "med-9",
+    "category": "pharmacy",
+    "text": "Atorvastatin 10mg #10 (Atorvastatin): ₹12, stock: 102. Rx: required."
+  },
+  {
+    "id": "med-10",
+    "category": "pharmacy",
+    "text": "Atorvastatin 10mg #11 (Atorvastatin): ₹12, stock: 144. Rx: required."
+  },
+  {
+    "id": "med-11",
+    "category": "pharmacy",
+    "text": "Metformin 500mg #12 (Metformin): ₹5, stock: 485. Rx: required."
+  },
+  {
+    "id": "med-12",
+    "category": "pharmacy",
+    "text": "Cetirizine 10mg #13 (Cetirizine): ₹3, stock: 457. Rx: not required."
+  },
+  {
+    "id": "med-13",
+    "category": "pharmacy",
+    "text": "Omeprazole 20mg #14 (Omeprazole): ₹8, stock: 302. Rx: not required."
+  },
+  {
+    "id": "med-14",
+    "category": "pharmacy",
+    "text": "Cetirizine 10mg #15 (Cetirizine): ₹3, stock: 160. Rx: not required."
+  },
+  {
+    "id": "med-15",
+    "category": "pharmacy",
+    "text": "Insulin Glargine #16 (Insulin): ₹650, stock: 319. Rx: required."
+  },
+  {
+    "id": "med-16",
+    "category": "pharmacy",
+    "text": "Paracetamol 500mg #17 (Acetaminophen): ₹2, stock: 323. Rx: not required."
+  },
+  {
+    "id": "med-17",
+    "category": "pharmacy",
+    "text": "Paracetamol 500mg #18 (Acetaminophen): ₹2, stock: 440. Rx: not required."
+  },
+  {
+    "id": "med-18",
+    "category": "pharmacy",
+    "text": "Amlodipine 5mg #19 (Amlodipine): ₹6, stock: 487. Rx: required."
+  },
+  {
+    "id": "med-19",
+    "category": "pharmacy",
+    "text": "Cetirizine 10mg #20 (Cetirizine): ₹3, stock: 156. Rx: not required."
+  },
+  {
+    "id": "med-20",
+    "category": "pharmacy",
+    "text": "Omeprazole 20mg #21 (Omeprazole): ₹8, stock: 106. Rx: not required."
+  },
+  {
+    "id": "med-21",
+    "category": "pharmacy",
+    "text": "Amlodipine 5mg #22 (Amlodipine): ₹6, stock: 324. Rx: required."
+  },
+  {
+    "id": "med-22",
+    "category": "pharmacy",
+    "text": "Insulin Glargine #23 (Insulin): ₹650, stock: 178. Rx: required."
+  },
+  {
+    "id": "med-23",
+    "category": "pharmacy",
+    "text": "Amoxicillin 500mg #24 (Amoxicillin): ₹15, stock: 213. Rx: required."
+  },
+  {
+    "id": "med-24",
+    "category": "pharmacy",
+    "text": "Omeprazole 20mg #25 (Omeprazole): ₹8, stock: 167. Rx: not required."
+  },
+  {
+    "id": "med-25",
+    "category": "pharmacy",
+    "text": "Atorvastatin 10mg #26 (Atorvastatin): ₹12, stock: 198. Rx: required."
+  },
+  {
+    "id": "med-26",
+    "category": "pharmacy",
+    "text": "Omeprazole 20mg #27 (Omeprazole): ₹8, stock: 202. Rx: not required."
+  },
+  {
+    "id": "med-27",
+    "category": "pharmacy",
+    "text": "Cetirizine 10mg #28 (Cetirizine): ₹3, stock: 222. Rx: not required."
+  },
+  {
+    "id": "med-28",
+    "category": "pharmacy",
+    "text": "Paracetamol 500mg #29 (Acetaminophen): ₹2, stock: 120. Rx: not required."
+  },
+  {
+    "id": "med-29",
+    "category": "pharmacy",
+    "text": "Amlodipine 5mg #30 (Amlodipine): ₹6, stock: 420. Rx: required."
+  },
+  {
+    "id": "med-30",
+    "category": "pharmacy",
+    "text": "Metformin 500mg #31 (Metformin): ₹5, stock: 93. Rx: required."
+  },
+  {
+    "id": "med-31",
+    "category": "pharmacy",
+    "text": "Amlodipine 5mg #32 (Amlodipine): ₹6, stock: 403. Rx: required."
+  },
+  {
+    "id": "med-32",
+    "category": "pharmacy",
+    "text": "Omeprazole 20mg #33 (Omeprazole): ₹8, stock: 409. Rx: not required."
+  },
+  {
+    "id": "med-33",
+    "category": "pharmacy",
+    "text": "Paracetamol 500mg #34 (Acetaminophen): ₹2, stock: 66. Rx: not required."
+  },
+  {
+    "id": "med-34",
+    "category": "pharmacy",
+    "text": "Cetirizine 10mg #35 (Cetirizine): ₹3, stock: 400. Rx: not required."
+  },
+  {
+    "id": "med-35",
+    "category": "pharmacy",
+    "text": "Amlodipine 5mg #36 (Amlodipine): ₹6, stock: 146. Rx: required."
+  },
+  {
+    "id": "med-36",
+    "category": "pharmacy",
+    "text": "Cetirizine 10mg #37 (Cetirizine): ₹3, stock: 449. Rx: not required."
+  },
+  {
+    "id": "med-37",
+    "category": "pharmacy",
+    "text": "Metformin 500mg #38 (Metformin): ₹5, stock: 22. Rx: required."
+  },
+  {
+    "id": "med-38",
+    "category": "pharmacy",
+    "text": "Metformin 500mg #39 (Metformin): ₹5, stock: 101. Rx: required."
+  },
+  {
+    "id": "med-39",
+    "category": "pharmacy",
+    "text": "Cetirizine 10mg #40 (Cetirizine): ₹3, stock: 266. Rx: not required."
+  },
+  {
+    "id": "med-40",
+    "category": "pharmacy",
+    "text": "Atorvastatin 10mg #41 (Atorvastatin): ₹12, stock: 328. Rx: required."
+  },
+  {
+    "id": "med-41",
+    "category": "pharmacy",
+    "text": "Omeprazole 20mg #42 (Omeprazole): ₹8, stock: 159. Rx: not required."
+  },
+  {
+    "id": "med-42",
+    "category": "pharmacy",
+    "text": "Atorvastatin 10mg #43 (Atorvastatin): ₹12, stock: 434. Rx: required."
+  },
+  {
+    "id": "med-43",
+    "category": "pharmacy",
+    "text": "Insulin Glargine #44 (Insulin): ₹650, stock: 424. Rx: required."
+  },
+  {
+    "id": "med-44",
+    "category": "pharmacy",
+    "text": "Amoxicillin 500mg #45 (Amoxicillin): ₹15, stock: 464. Rx: required."
+  },
+  {
+    "id": "med-45",
+    "category": "pharmacy",
+    "text": "Cetirizine 10mg #46 (Cetirizine): ₹3, stock: 452. Rx: not required."
+  },
+  {
+    "id": "med-46",
+    "category": "pharmacy",
+    "text": "Amoxicillin 500mg #47 (Amoxicillin): ₹15, stock: 247. Rx: required."
+  },
+  {
+    "id": "med-47",
+    "category": "pharmacy",
+    "text": "Omeprazole 20mg #48 (Omeprazole): ₹8, stock: 202. Rx: not required."
+  },
+  {
+    "id": "med-48",
+    "category": "pharmacy",
+    "text": "Cetirizine 10mg #49 (Cetirizine): ₹3, stock: 342. Rx: not required."
+  },
+  {
+    "id": "med-49",
+    "category": "pharmacy",
+    "text": "Omeprazole 20mg #50 (Omeprazole): ₹8, stock: 172. Rx: not required."
+  },
+  {
+    "id": "ins-0",
+    "category": "insurance",
+    "text": "Star Health Insurance. Plans: Family Floater, Individual, Senior Citizen. Claims: Submit claim form with bills within 30 days at insurance desk.. Documents: Policy copy, ID proof, Hospital bills, Discharge summary."
+  },
+  {
+    "id": "ins-1",
+    "category": "insurance",
+    "text": "ICICI Lombard. Plans: Health AdvantEdge, Complete Health. Claims: Cashless via TPA desk or reimbursement within 15 days.. Documents: Claim form, Bills, Prescriptions, Diagnostic reports."
+  },
+  {
+    "id": "ins-2",
+    "category": "insurance",
+    "text": "HDFC ERGO. Plans: Optima Restore, Energy Silver. Claims: Pre-authorization for planned admissions; emergency within 24 hours.. Documents: Policy document, KYC, Medical records."
+  },
+  {
+    "id": "ins-3",
+    "category": "insurance",
+    "text": "Max Bupa. Plans: ReAssure, Health Companion. Claims: Online claim submission via portal or hospital desk.. Documents: Claim form, Invoices, Doctor certificate."
+  },
+  {
+    "id": "ins-4",
+    "category": "insurance",
+    "text": "Insurance Provider 5. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-5",
+    "category": "insurance",
+    "text": "Insurance Provider 6. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-6",
+    "category": "insurance",
+    "text": "Insurance Provider 7. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-7",
+    "category": "insurance",
+    "text": "Insurance Provider 8. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-8",
+    "category": "insurance",
+    "text": "Insurance Provider 9. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-9",
+    "category": "insurance",
+    "text": "Insurance Provider 10. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-10",
+    "category": "insurance",
+    "text": "Insurance Provider 11. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-11",
+    "category": "insurance",
+    "text": "Insurance Provider 12. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-12",
+    "category": "insurance",
+    "text": "Insurance Provider 13. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-13",
+    "category": "insurance",
+    "text": "Insurance Provider 14. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-14",
+    "category": "insurance",
+    "text": "Insurance Provider 15. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-15",
+    "category": "insurance",
+    "text": "Insurance Provider 16. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-16",
+    "category": "insurance",
+    "text": "Insurance Provider 17. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-17",
+    "category": "insurance",
+    "text": "Insurance Provider 18. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-18",
+    "category": "insurance",
+    "text": "Insurance Provider 19. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "ins-19",
+    "category": "insurance",
+    "text": "Insurance Provider 20. Plans: Basic, Premium. Claims: Submit at insurance desk.. Documents: Policy, ID, Bills."
+  },
+  {
+    "id": "emg-0",
+    "category": "emergency",
+    "text": "Emergency Department: 24/7 emergency care. Phone: +91-80-5555-0199. Location: Ground Floor Gate 2. 24/7: true. Walk in or call ambulance. Triage within 5 minutes."
+  },
+  {
+    "id": "emg-1",
+    "category": "emergency",
+    "text": "Ambulance Service: City-wide ambulance. Phone: +91-80-5555-0200. Location: Ambulance Bay. 24/7: true. "
+  },
+  {
+    "id": "emg-2",
+    "category": "emergency",
+    "text": "Trauma Center: Level 1 trauma. Phone: +91-80-5555-0199. Location: Ground Floor. 24/7: true. "
+  },
+  {
+    "id": "emg-3",
+    "category": "emergency",
+    "text": "Poison Control: Toxicology support. Phone: +91-80-5555-0198. Location: undefined. 24/7: true. "
+  }
+]

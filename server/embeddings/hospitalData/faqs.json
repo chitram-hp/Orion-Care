@@ -1,0 +1,67 @@
+[
+  {
+    "id": "faq-opd-timings",
+    "category": "OPD Schedule",
+    "text": "OPD (Outpatient Department) timings are Monday to Saturday from 8:00 AM to 8:00 PM, and Sunday from 9:00 AM to 1:00 PM. Sunday afternoons are reserved for emergency cases only."
+  },
+  {
+    "id": "faq-hospital-timings",
+    "category": "Hospital Timings",
+    "text": "The main hospital building is open 24 hours a day, 7 days a week. Visiting and OPD hours differ per department; the Emergency Department never closes."
+  },
+  {
+    "id": "faq-visiting-hours",
+    "category": "Visiting Hours",
+    "text": "General ward visiting hours are 10:00 AM to 12:00 PM and 5:00 PM to 7:00 PM daily. ICU visiting is limited to two 15-minute slots per day, and only one visitor is allowed at a time."
+  },
+  {
+    "id": "faq-emergency",
+    "category": "Emergency Services",
+    "text": "The Emergency Department operates 24/7 at Ground Floor, Gate 2. The Emergency helpline number is +1-800-555-0199. Ambulance services are available round the clock by calling the same number or +1-800-555-0111."
+  },
+  {
+    "id": "faq-blood-bank",
+    "category": "Blood Bank",
+    "text": "The hospital Blood Bank is located on the Ground Floor near the Emergency wing and operates 24/7. All major blood groups are typically stocked; call extension 220 to confirm availability before arriving."
+  },
+  {
+    "id": "faq-icu",
+    "category": "ICU Availability",
+    "text": "The hospital has a 20-bed multi-specialty ICU. Real-time bed availability is confirmed at the time of admission by calling the ICU desk at extension 245. Priority is always given to critical emergency cases."
+  },
+  {
+    "id": "faq-pharmacy",
+    "category": "Pharmacy",
+    "text": "The in-hospital Pharmacy on the Ground Floor is open 24 hours a day, every day of the week, including public holidays."
+  },
+  {
+    "id": "faq-lab",
+    "category": "Laboratory Services",
+    "text": "The Laboratory and Diagnostics department is open Monday to Saturday 7:00 AM to 9:00 PM, and Sunday 8:00 AM to 2:00 PM. Emergency lab tests are processed 24/7 through the Emergency Department."
+  },
+  {
+    "id": "faq-appointment-process",
+    "category": "Appointment Process",
+    "text": "Appointments can be booked online through the patient portal, via the AI Assistant chat, or by calling the front desk at +1-800-555-0100. Walk-in patients are seen on a first-come, first-served basis, subject to doctor availability."
+  },
+  {
+    "id": "faq-insurance",
+    "category": "Insurance",
+    "text": "The hospital accepts most major insurance providers including BlueCross, Aetna, UnitedHealthcare, Cigna, and government health schemes. Patients should bring their insurance card and a valid photo ID; the billing desk can confirm specific plan coverage."
+  },
+  {
+    "id": "faq-location",
+    "category": "Hospital Location",
+    "text": "City Care Hospital is located at 123 Wellness Avenue, Springfield. It is accessible via Metro Blue Line (Wellness Ave station) and has a dedicated visitor parking lot with 300 spaces."
+  },
+  {
+    "id": "faq-contact",
+    "category": "Contact Details",
+    "text": "Main reception: +1-800-555-0100. Emergency: +1-800-555-0199. Ambulance: +1-800-555-0111. General email: info@citycarehospital.example."
+  },
+  {
+    "id": "faq-ambulance",
+    "category": "Ambulance Service",
+    "text": "Ambulance service is available 24/7 with an average response time of 12-15 minutes within city limits. Call +1-800-555-0111 for immediate dispatch. GPS-tracked ambulances are equipped with basic life support equipment."
+  }
+]

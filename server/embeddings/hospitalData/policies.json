@@ -1,0 +1,17 @@
+[
+  {
+    "id": "policy-visitor",
+    "category": "Hospital Policies",
+    "text": "Visitors must register at the front desk and wear a visitor badge at all times. A maximum of two visitors per patient is allowed in general wards; ICU and isolation wards have stricter single-visitor rules."
+  },
+  {
+    "id": "policy-discharge",
+    "category": "Hospital Policies",
+    "text": "Standard discharge time is 12:00 PM. Patients requiring extended stays beyond discharge time may be moved to a day-care holding area while paperwork and billing are finalized."
+  },
+  {
+    "id": "policy-covid",
+    "category": "Hospital Policies",
+    "text": "Masks are recommended but not mandatory in general areas; masks are required in the ICU, oncology ward, and isolation wards. Hand sanitizing stations are available at every entrance."
+  }
+]
