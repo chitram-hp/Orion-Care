@@ -962,7 +962,7 @@ function ContactSection() {
                 {[
                   { icon: Github,   label: "GitHub",    href: "https://github.com/chitram-hp",            target: "_blank" },
                   { icon: Linkedin, label: "LinkedIn",  href: "https://www.linkedin.com/in/chitra-mv/",   target: "_blank" },
-                  { icon: Globe,    label: "Portfolio", href: "#",                                         target: "_self" },
+                  { icon: Globe,    label: "Portfolio", href: "https://chitra-portfolio-ochre.vercel.app/", target: "_blank" },
                 ].map(s => (
                   <a key={s.label} href={s.href} target={s.target} rel={s.target === "_blank" ? "noopener noreferrer" : undefined}
                     className="flex-1 flex items-center justify-center gap-2 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-indigo-50 dark:hover:bg-indigo-950/40 hover:border-indigo-200 dark:hover:border-indigo-800 hover:text-indigo-600 transition-all">
